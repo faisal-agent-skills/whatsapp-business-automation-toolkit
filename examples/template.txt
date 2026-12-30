@@ -1,0 +1,3 @@
+Assalam-o-Alaikum {{name}}! This week at our store in {{city}} you get {{offer}} on selected items. Visit us or order online: https://example.com/shop
+
+Reply STOP to opt out.

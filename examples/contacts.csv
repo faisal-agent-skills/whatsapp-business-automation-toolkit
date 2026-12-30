@@ -1,0 +1,8 @@
+name,phone,opt_in,city,offer
+Ayesha Khan,+92 300 1234567,yes,Lahore,20% off kurtis
+Bilal Ahmed,0300-7654321,yes,Karachi,free delivery
+Ayesha Khan (duplicate),00923001234567,yes,Lahore,20% off kurtis
+Usman Tariq,+92 321 5550100,no,Islamabad,20% off kurtis
+Fatima Noor,12345,yes,Multan,free delivery
+Hassan Raza,(+92) 333 5550199,true,Faisalabad,20% off kurtis
+No Opt-In Record,+92 345 5550142,,Rawalpindi,free delivery
